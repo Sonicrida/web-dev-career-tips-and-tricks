@@ -30,7 +30,7 @@ There are tons of places but a lot of them are a mess to sift through. Here are 
 * [We Work Remotely](https://weworkremotely.com/)
 * [Who Is Hiring](https://whoishiring.io/)
 * [Remote OK](https://remoteok.io/)
-* [Remotive](https://remotive.io/remote-jobs/software-dev)
+* [Remotive](https://remotive.com/remote-jobs/software-development)
 * [Remote Jobs from Hackernews hand picked by Remote Leaf](https://remoteleaf.com/whoishiring)
 
 **Keep in mind that networking will always be better than any of the things listed above. I'll write about that soon but keep in mind that you're up against the world when you're only focused on cold approaching companies with job applications.** 
