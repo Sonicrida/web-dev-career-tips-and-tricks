@@ -27,7 +27,7 @@ There are tons of places but a lot of them are a mess to sift through. Here are 
   
 #### Remote Specific Sites
 
-* [We Work Remotely](https://remotive.com/)
+* [We Work Remotely](https://weworkremotely.com/)
 * [Who Is Hiring](https://whoishiring.io/)
 * [Remote OK](https://remoteok.io/)
 * [Remotive](https://remotive.io/remote-jobs/software-dev)
