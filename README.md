@@ -14,11 +14,9 @@ If you have any questions, feel free to **[reach out to me on Twitter](https://t
 
 There are tons of places but a lot of them are a mess to sift through. Here are some of my favorites but these definitely aren't the only places that you can find work
 
-* [AngelList Startup Jobs](https://angel.co/jobs)
-* [Stackoverflow Careers](https://stackoverflow.com/jobs)
-* [Github Jobs](https://jobs.github.com/positions)
-* [The Hacker News Monthly "Who's Hiring" Posts](https://hn.algolia.com/?sort=byDate&prefix=false&page=0&dateRange=all&type=story&storyText=false&query=Ask%20HN:%20Who%20is%20Hiring%3F%202018)  
-  This will list the posts from 2018 but I'm sure that there is a lot of value in modifying the query to view the 2017 posts as well. [HN Hiring](http://hnhiring.me/) is a site dedicated to searching through these posts but keep in mind that you need to click through to see comments because there can be useful information in them. There is also a monthly post for [Freelancers](https://hn.algolia.com/?sort=byDate&prefix=false&page=0&dateRange=all&type=story&storyText=false&query=Ask%20HN:%20freelancer%3F%20seeking) as well as a [Who wants to be Hired?](https://hn.algolia.com/?sort=byDate&prefix=false&page=0&dateRange=all&type=story&storyText=false&query=Ask%20HN:%20Who%20wants%20to%20be%20hired) post for people willing to post their info and be contacted directly instead.
+* [WellFound Startup Jobs](https://wellfound.com/jobs)
+* [The Hacker News Monthly "Who's Hiring" Posts](https://hn.algolia.com/?dateRange=all&page=0&prefix=true&query=Ask%20HN%3A%20Who%20is%20Hiring%25%202026&sort=byDate&type=story)  
+  This will list the posts from December 2026 but I'm sure that there is a lot of value in modifying the query to view the other posts as well. [HN Hiring](http://hnhiring.me/) is a site dedicated to searching through these posts but keep in mind that you need to click through to see comments because there can be useful information in them. There is also a monthly post for [Freelancers](https://hn.algolia.com/?dateRange=all&page=0&prefix=true&query=Ask%20HN%3A%20freelancer%20seeking&sort=byDate&type=story) as well as a [Who wants to be Hired?](https://hn.algolia.com/?sort=byDate&prefix=false&page=0&dateRange=all&type=story&storyText=false&query=Ask%20HN:%20Who%20wants%20to%20be%20hired) post for people willing to post their info and be contacted directly instead.
 * [Regional Tech Slacks](https://github.com/ladyleet/tech-community-slacks)  
   Many cities or regions have a dedicated tech slack group and they usually have a jobs channel for people looking for work in those locations. This is a nice list of them put together by [Tracy Lee](https://github.com/ladyleet)
 * **Companies you like**  
@@ -32,7 +30,7 @@ There are tons of places but a lot of them are a mess to sift through. Here are 
 * [We Work Remotely](https://weworkremotely.com/)
 * [Who Is Hiring](https://whoishiring.io/)
 * [Remote OK](https://remoteok.io/)
-* [Remotive](https://remotive.io/remote-jobs/software-dev)
+* [Remotive](https://remotive.com/remote-jobs/software-development)
 * [Remote Jobs from Hackernews hand picked by Remote Leaf](https://remoteleaf.com/whoishiring)
 
 **Keep in mind that networking will always be better than any of the things listed above. I'll write about that soon but keep in mind that you're up against the world when you're only focused on cold approaching companies with job applications.** 
@@ -64,8 +62,8 @@ Here are a couple of services that I think are great for hosting various project
 Netlify is my favorite way to host a static site or client-side application these days. It seamlessly integrates with Github and you can also drag a project folder right into it(useful for that short period in time where you haven't tried Github out yet). With modern static site generators like Gatsby, Hugo, or Jekyll, you can even host blogs for free!
 * **[Github Pages](https://pages.github.com/)**  
 Github Pages is an extremely popular way to host a website directly from your github repo. It's quick and painless and a fine choice for hosting a client-side app or static site
-* **[Now by Zeit](https://zeit.co/now)**  
-A ridiculously simple tool for hosting node js applications for **free**! It's an insanely useful tool as long as you don't mind that your code is open to the public (fine for portfolio sites for example).
+* **[Vercel](https://vercel.com/home)**  
+Vercel makes it easy to deploy websites and web apps from a Git repository, with automatic deployments and preview links. Its free Hobby plan is suitable for personal, non-commercial projects such as portfolios.
 * **[Surge](https://surge.sh/)**  
 Another great tool for hosting static sites for free with a slick command line interface
 * **[Digital Ocean](https://www.digitalocean.com/)**  
